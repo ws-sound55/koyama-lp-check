@@ -241,7 +241,7 @@ d.querySelectorAll('.board .btns,.cta,.ft,#visit').forEach(function(n){io.observ
 
 /* 工場見学の申込フォーム：ENDPOINT に送信先（Google Apps Script のURL）を設定 */
 (function(){
-var ENDPOINT='';
+var ENDPOINT='https://script.google.com/macros/s/AKfycbwDB18f1IWWPuib7pbseHOBhoUnida6ONbwu3YELt6S869SyzirVdQGct-BCmE1-hAq/exec';
 var d=document,$=function(i){return d.getElementById(i);},f=$('vf'),c=$('vc'),t=$('vt'),go=f.querySelector('.fgo'),send=$('vs'),back=$('vb'),msg=$('e-send'),data=null,busy=false;
 var L={name:'お名前',address:'ご住所',mobile:'携帯番号',status:'現在の状況',message:'その他（質問など）'};
 go.disabled=false;
